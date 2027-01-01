@@ -1,6 +1,5 @@
 # Black Studio Homepage Builder for Genesis #
 **Contributors:** [black-studio](https://profiles.wordpress.org/black-studio/), [marcochiesi](https://profiles.wordpress.org/marcochiesi/), [thedarkmist](https://profiles.wordpress.org/thedarkmist/)  
-**Donate link:** https://www.blackstudio.it/en/wordpress-plugins/black-studio-homepage-builder/   
 **Tags:** genesis, home, homepage, home page, front page, front page, siteorigin, page builder, responsive  
 **Requires at least:** 4.0  
 **Tested up to:** 6.0  
