@@ -46,7 +46,7 @@ In particular this plugin does the following:
 ### Get involved ###
 
 * Developers can contribute to the source code on our [GitHub repository](https://github.com/black-studio/black-studio-homepage-builder).
-* Users can contribute by leaving a 5 stars [review](https://wordpress.org/support/view/plugin-reviews/black-studio-homepage-builder#postform) or making a [donation](https://www.blackstudio.it/en/wordpress-plugins/black-studio-homepage-builder/).
+* Users can contribute by leaving a 5 stars [review](https://wordpress.org/support/view/plugin-reviews/black-studio-homepage-builder#postform).
 
 ## Installation ##
 
